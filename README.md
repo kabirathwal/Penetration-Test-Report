@@ -1,6 +1,6 @@
 # Rekall Corporation Penetration Test Report
 
-Penetration test of **Rekall Corporation**, a fictional company, covering its web application, Linux hosts, and Windows hosts. This was my capstone project for the **UC Berkeley Extension Cybersecurity Boot Camp** (2022). The testing was a team capture-the-flag exercise; I wrote this report individually.
+Penetration test of **Rekall Corporation**, a fictional company, covering its web application, Linux hosts, and Windows hosts. This was my capstone project for the **UC Berkeley Extension Cybersecurity Boot Camp** (2022). The testing was a team capture-the-flag exercise; I wrote this report individually, using the boot camp's report template.
 
 📄 [Read the full report (PDF)](Rekall%20Corporation%20-%20Penetration%20Test%20Report.pdf)
 
@@ -34,4 +34,4 @@ Nmap/Zenmap, Nessus, Metasploit, John the Ripper, FTP, and OSINT sources (WHOIS 
 ## What's in the report
 Methodology, scope, an executive summary, a severity rating for each finding, screenshot evidence, and specific remediation steps for every finding.
 
-*Revised to correct remediation guidance and factual errors in the original submission.*
+*Revised in November 2026 to correct remediation guidance and factual errors in the original submission.*
