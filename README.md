@@ -7,7 +7,8 @@ Penetration test of **Rekall Corporation**, a fictional company, covering its we
 ## Scope
 - **Web application:** Rekall's public site (192.168.14.35)
 - **Linux hosts:** 192.168.13.0/24
-- **Windows hosts:** 172.22.117.0/24, plus Rekall's public GitHub
+- **Windows hosts:** 172.22.117.0/24
+- **OSINT:** public records for totalrekall.xyz (WHOIS, certificates) and Rekall's public GitHub
 
 ## Findings
 
