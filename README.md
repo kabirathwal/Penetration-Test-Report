@@ -35,4 +35,4 @@ Nmap/Zenmap, Nessus, Metasploit, John the Ripper, FTP, and OSINT sources (WHOIS 
 ## What's in the report
 Methodology, scope, an executive summary, a severity rating for each finding, screenshot evidence, and specific remediation steps for every finding.
 
-*Revised in November 2026 to correct remediation guidance and factual errors in the original submission.*
+*Revised in November and December 2026 to correct remediation guidance and factual errors, add a scope table, and fix technical wording.*
